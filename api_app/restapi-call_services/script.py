@@ -18,19 +18,15 @@ def functionauthorization(usercredentials):
     aai.settings.api_key = usercredentials
     print("AssemblyAI API configured successfully")
 
-
-def functionspeech(userinputspeech):
-    tts = gTTS(text=userinputspeech, lang="en")
-    tts.save("speech.mp3")
-    print("Audio file generated: speech.mp3")
+def functionspeech():
+    voice = "speech.mp3"  # Saved audio file ka path
 
     transcriber = aai.Transcriber()
-    transcript = transcriber.transcribe("speech.mp3")
+    transcript = transcriber.transcribe(voice)
 
     print("Transcription:", transcript.text)
 
 
 functionauthorization(usercredentials)
+functionspeech()
 
-userinputspeech = "Hello, who is this?"
-functionspeech(userinputspeech)
