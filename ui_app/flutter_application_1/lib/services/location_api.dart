@@ -2,7 +2,8 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class LocationApi {
-  static const String baseUrl = 'http://10.0.2.2:8000';
+  static const String baseUrl =
+      'https://crm-call-dpauuwqrj-faizanimran.vercel.app';
 
   // POST: Location + Name
   Future<Map<String, dynamic>> postLocation(
