@@ -3,7 +3,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from pathlib import Path
 import json
-
+from restapi_call_services.script import telnyx_client
 from main import functionlocationgoogle
 
 app = FastAPI()
@@ -41,3 +41,11 @@ def functiongetextraction():
 def functiongetcompanies():
     result = functiongetextraction()
     return {"success": True, "data": result}
+
+class TelnyxRequest(BaseModel):
+    to: str
+    from_: str
+
+@app.post("/telynxpost/")
+def functiontelynxpost(request: TelnyxRequest):
+    return {"success": True, "message": "Telnyx POST route working"}
