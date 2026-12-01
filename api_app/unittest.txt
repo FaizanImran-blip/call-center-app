@@ -12,3 +12,4 @@ curl -X POST "https://crm-call-api.vercel.app/postlocation/" \
 -d '{"location":"Lahore","name":"Software Houses"}'
 
 curl -X GET "https://crm-call-api.vercel.app/getcompanies/"
+--
