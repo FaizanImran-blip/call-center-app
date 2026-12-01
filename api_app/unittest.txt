@@ -17,4 +17,4 @@ curl -X GET "https://crm-call-api.vercel.app/getcompanies/"
 curl -X POST "https://crm-call-api.vercel.app/telynxpost/" -H "Content-Type: application/json" -d '{"to":"+447XXXXXXXXX","from_":"+1XXXXXXXXXX"}'
 
 
-telynx or assembly api integrated with sdk.
+telynx or assembly api integrated with sdk.--
