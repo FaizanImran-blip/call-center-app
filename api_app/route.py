@@ -81,17 +81,20 @@ async def telnyx_webhook(request: Request):
 # Required: connection_id, to, from
 # Optional: webhook_url, client_state, command_id, timeout_secs
 
+
 # 2. POST /actions/streaming_start
-# Required: stream_url, stream_track
-# Optional: stream_codec, stream_bidirectional_mode
+# Required: None (check API schema)
+# Optional: stream_url, stream_track, stream_codec,
+# stream_bidirectional_mode
 
 # 3. POST /actions/streaming_stop
 # Required: call_control_id (URL path)
 # Usually no request body required.
 
 # 4. POST /actions/transcription_start
-# Required: language, transcription_engine, transcription_tracks
-# Optional: client_state, command_id
+# Required: None (check API schema)
+# Optional: language, transcription_engine,
+# transcription_tracks, client_state, command_id
 
 # 5. POST /actions/transcription_stop
 # Required: call_control_id (URL path)
