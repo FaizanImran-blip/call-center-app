@@ -2,6 +2,8 @@
 from fastapi import FastAPI
 from fastapi import Request
 from pydantic import BaseModel
+import os
+from pydantic import BaseModel, Field
 from pathlib import Path
 #Telnyx SDK verify → Voice API Application mein primary + failover webhook configure
 #  → Vercel deploy → Telnyx Call Control API se real outbound call → 
@@ -9,6 +11,7 @@ from pathlib import Path
 import json
 from restapi_call_services.script import telnyx_client
 from main import functionlocationgoogle
+
 
 app = FastAPI()
 
