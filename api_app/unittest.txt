@@ -15,14 +15,7 @@ curl -X GET "https://crm-call-api.vercel.app/getcompanies/"
 
 
 
-<<<<<<< HEAD
-curl -X POST "https://crm-call-api.vercel.app/telynxpost/" -H "Content-Type: application/json" -d '{"to":"+447XXXXXXXXX","from_":"+1XXXXXXXXXX"}'
 
-
-telynx or assembly api integrated with sdk.--
-
-=======
->>>>>>> efc7503 (telynx sdk -> webhook -> integration endpoints pending..)
 integration apis:
 1. Telnyx Calling: $0.007/min outbound US (plus destination-dependent carrier fees). 
    Telnyx
@@ -30,7 +23,37 @@ integration apis:
    Deepgram
 3. ElevenLabs Voice Generation: $0.05–$0.10 per 1,000 characters. 
    ElevenLabs
-<<<<<<< HEAD
-   
-=======
->>>>>>> efc7503 (telynx sdk -> webhook -> integration endpoints pending..)
+
+
+
+endpoints integration telynx:
+POST /v2/calls — Outbound call
+POST /v2/calls/{call_control_id}/actions/answer — Answer inbound call
+POST /v2/calls/{call_control_id}/actions/reject — Reject inbound call
+POST /v2/calls/{call_control_id}/actions/hangup — End call
+POST /webhook — Receive inbound/outbound call events (your FastAPI route, not a Telnyx API endpoint).
+
+each fields:
+-------
+1. POST /v2/calls
+connection_id (required)
+to (required)
+from (required)
+webhook_url (optional)
+webhook_url_method (optional)
+-----------
+2. POST /actions/answer
+No required body parameters.
+client_state (optional)
+command_id (optional)
+--------
+3. POST /actions/reject
+cause (required)
+client_state (optional)
+command_id (optional)
+----------
+4. POST /actions/hangup
+No required body parameters.
+client_state (optional)
+command_id (optional)
+
