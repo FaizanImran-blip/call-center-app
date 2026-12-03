@@ -1,0 +1,3 @@
+SDK Install → API Key Setup → Phone Number & Voice API Application Configure →
+ Outbound Voice Profile Configure → Webhook URL Configure →
+  Backend API Endpoints Integrate → Call Request Test → Webhook Events Verify → Call Status/Response Verify.
