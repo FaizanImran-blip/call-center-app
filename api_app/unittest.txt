@@ -15,11 +15,14 @@ curl -X GET "https://crm-call-api.vercel.app/getcompanies/"
 
 
 
+<<<<<<< HEAD
 curl -X POST "https://crm-call-api.vercel.app/telynxpost/" -H "Content-Type: application/json" -d '{"to":"+447XXXXXXXXX","from_":"+1XXXXXXXXXX"}'
 
 
 telynx or assembly api integrated with sdk.--
 
+=======
+>>>>>>> efc7503 (telynx sdk -> webhook -> integration endpoints pending..)
 integration apis:
 1. Telnyx Calling: $0.007/min outbound US (plus destination-dependent carrier fees). 
    Telnyx
@@ -27,4 +30,7 @@ integration apis:
    Deepgram
 3. ElevenLabs Voice Generation: $0.05–$0.10 per 1,000 characters. 
    ElevenLabs
+<<<<<<< HEAD
    
+=======
+>>>>>>> efc7503 (telynx sdk -> webhook -> integration endpoints pending..)
